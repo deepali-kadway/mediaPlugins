@@ -1,0 +1,7 @@
+{
+  "name": "mediaPlugins",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
